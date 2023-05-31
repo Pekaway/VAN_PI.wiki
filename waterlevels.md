@@ -1,4 +1,4 @@
-## Water Level Measuring 
+## Water Level Measuring
 
 # Hardware
 
@@ -34,14 +34,14 @@ The measuring is time critical, so we had to care about the cpu usage. Of course
 The script itself is located at ~/pekaway/ads_py/web1.py (with interpreter python3)
 
 get requests on localhost:8080 <br>
--> gives level1 to level4 ADC values 
+-> gives level1 to level4 ADC values
 
 In Node-RED the ADC values are scaled from 0-100. To configure the scaling we implemted two ways:
 
-^^Method 1^^ -> set ohms <br>
+*Method 1* -> set ohms <br>
 You know the correct ohm values of your sensor. Set it up to each channel. We then calculate then the approximate values (Only works for resistance sensors).
 
-^^Method 2^^ -> full empty <br>
+*Method 2* -> full/empty <br>
 Works on capacative and resistance sensors
 
 Example:<br>

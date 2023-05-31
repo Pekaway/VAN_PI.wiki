@@ -30,7 +30,7 @@ Please be advised, you won't be able to use the Shelly cloud function via the Sh
 
 We prepared a Tasmota image with everything preconfigured, all you need to set is the wifi credentials so that your Tasmota device can connect to the broker.
 
-You can flash it by either directly connecting your device to the Raspberry Pi and go to Config -> System -> Flashtool (see <a href="/mkdocs/config/#flashtool">here</a>), or use our webflasher at <a href="https:vanpi.de/flashesp" target="_blank">flashesp</a>. You could also download the image from <a href="https://vanpi.de/pages/downloads" target="_blank">https://vanpi.de/pages/downloads</a> and flash it in your preferred way.
+You can flash it by either directly connecting your device to the Raspberry Pi and go to Config -> System -> Flashtool (see <a href="/mkdocs/config/#flashtool">here</a>), or use our webflasher at <a href="https://flashesp.pekaway.de" target="_blank">flashesp</a>. You can also download the image from <a href="https://vanpi.de/pages/downloads" target="_blank">https://vanpi.de/pages/downloads</a> and flash it in your preferred way.
 
 ## More
 

@@ -1,7 +1,6 @@
 # Shunt - Battery Monitor
 
-^^Short^^:  A shunt is a device that creates a low-resistance path for electric current. We are measuring the voltage drop of the current and then recalculate the current. Measured over time we can track the state of charge from the battery.
-
+*Short*:  A shunt is a device that creates a low-resistance path for electric current. We are measuring the voltage drop of the current and then recalculate the current. Measured over time we can track the state of charge from the battery.
 
 # Hardware
 
