@@ -41,7 +41,7 @@ please check our website for the tutorial.
 
 ## Truma
 you can check this.
-https://github.com/mc0110/inetbox2mqtt
+https://github.com/mc0110/inetbox2mqtt <br>
 we have not yet implemented this.
 
 
