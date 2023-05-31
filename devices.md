@@ -63,7 +63,11 @@ Known JBD batteries:
 
 <a href="https://github.com/Pekaway/VAN_PI/wiki/heater">go to heater</a>
 
+## MaxxFan
 
+#IR
+
+#Wired
 
 ## GOK Senso4s Gas Gauge (Bluetooth)
 ...
