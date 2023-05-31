@@ -11,16 +11,16 @@ For now it only works with ESP8266 modules.
  
 - my_user_config.h:
     * added pca9685 driver
-    * set default freq to 140hz 
+    * set default freq to 140hz
     * added mcp20017 driver
     * set mcp20017 in output mode
-    * enabled wifi_manager as standard if no wifi is available 
+    * enabled wifi_manager as standard if no wifi is available
 
 - PCA9685 is used to control the mosfetboard
-(see [PCA INFO](https://tasmota.github.io/docs/PCA9685/){target=_blank})
+(see [PCA INFO](https://tasmota.github.io/docs/PCA9685/))
 
 - MCP20017 is used to control the relays on the relayboard
-(see [MCP2017 INFO](https://tasmota.github.io/docs/MCP230xx/){target=_blank})
+(see [MCP2017 INFO](https://tasmota.github.io/docs/MCP230xx/)
 
 
 ### Changes in Tasmota firmware
@@ -35,9 +35,9 @@ To make it easy for you we preconfigured the settings directly in Tasmota. Basic
 
 ## Flashing PekawayMOTA
 
-[Download Firmware](https://vanpi.de/pages/downloads){target=_blank}
+[Download Firmware](https://vanpi.de/pages/downloads)
 
-[Webinstaller](https://vanpi.de/flashesp){target=_blank}
+<a href="https://flashesp.pekaway.de" target="_blank">Webinstaller</a>
 
 Or you can use the VanPI onboard flashtool. You'll find it in the webinterface, go to config > system > flashtool.
 
