@@ -113,13 +113,13 @@ Since many devices are using a serial interface to exchange data, the VanPi syst
 
 On the VanPi circuit boards we also brought out the UART3 port of the Raspberry Pi, which can be used for communication. We describe this port as "MULTIUART" and it can be connected to with a JST-PH (4 pin) plug.
 
-All serial configuration is done in Node-Red in the "connections flow". 
-There we bind directly all serials to Node-Red. So if you want to use a serial port on an other tool you have do deactivate or delete it in the "connections flow". The connections flow also setup the baudrates and the routing to the different device flows. 
+All serial configuration is done in Node-Red in the "connections flow".
+There we bind directly all serials to Node-Red. So if you want to use a serial port on an other tool you have do deactivate or delete it in the "connections flow". The connections flow also setup the baudrates and the routing to the different device flows.
 
 **MULTIUART can only handle 3.3V and max amps of 50mA!**
 
 MULTIUART PORT (JST CONNECTOR) is connected to /dev/ttyAMA1  (UART5)
-BREAKOUT UART 
+BREAKOUT UART
 
 
 
@@ -129,14 +129,14 @@ BREAKOUT UART
 
 TXD1 - GPIO14 - Pin8  DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
 RXD1 - GPIO15 - Pin10 DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
-TXD2 - GPIO0 - Pin27  connected to raspberry zero pads 
+TXD2 - GPIO0 - Pin27  connected to raspberry zero pads
 RXD2 - GPIO1 - Pin28  connected to raspberry zero pads
 TXD3 - GPIO5 - Pin29   - not in use
 RXD3 - GPIO4 - Pin7    - not in use
 TXD4 - GPIO8 - Pin24 connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW
 RXD4 - GPIO9 - Pin21  connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW
 TXD5 - GPIO12 - Pin32 Relayboard breakout TX5 RX5 + MultiUart
-RXD5 - GPIO13 - Pin33 Relayboard breakout TX5 RX5 + MultiUart 
+RXD5 - GPIO13 - Pin33 Relayboard breakout TX5 RX5 + MultiUart
 
 
 On our first PCBs (the blue ones) we used UART3 for the Multiuart.
@@ -144,15 +144,15 @@ On our first PCBs (the blue ones) we used UART3 for the Multiuart.
 
 To use these hardware UART you have to setup the "dtoverlay=uart2,uart3,uart4,uart5" on the boot/config.txt.
 
-On the VANPI IMAGE we are using only UART5 because of software problems. This will be fixed soon. 
+On the VANPI IMAGE we are using only UART5 because of software problems. This will be fixed soon.
  
 
 
-### USB SERIAL 
+### USB SERIAL
 
-To have a stable connection between you usb-serial-adapter we setup a udev rule to bind the specific usb-ports on the PI to a fixed serial device name. If you dont have fixed names for it sometimes after rebooting the system the connection where swapped. 
+To have a stable connection between you usb-serial-adapter we setup a udev rule to bind the specific usb-ports on the PI to a fixed serial device name. If you dont have fixed names for it sometimes after rebooting the system the connection where swapped.
 
-/etc/udev/rules.d/ 
+/etc/udev/rules.d/
 
 
 ![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/miscellaneous/udev-rules-putty.png)
@@ -174,9 +174,3 @@ Victron Devices can be connected either via the MULTIUART or the USB interface.
 In our shop section we do offer USB adapters with integrated level convertes, which can be used with all Victron devices.!
 
 For further details about Victron devices, Victron offers well written documentations regarding the protocols they are using.
-
-
-
-
-
-
