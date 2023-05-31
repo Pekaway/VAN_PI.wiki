@@ -1,6 +1,6 @@
 # Introduction
 
-Nearly all auxiliary heaters on the market use a serial communciation between the control panel and the heater. Our goal was to integrate these communication protocols. 
+Nearly all auxiliary heaters on the market use a serial communication between the control panel and the heater. Our goal was to integrate these communication protocols. 
 There are some major differences between each system. The protocols and the used communication hardware had to be reverse engineered for each heater. 
 
 

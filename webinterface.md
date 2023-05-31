@@ -1,17 +1,17 @@
 # Pekaway GUI
 
-Graphical User Interface of the Pekaway system consists of 5 main screens, which are described below. The frontend is served by the Node-Red Dashboard add-on (<a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">nodered.org/node/node-red-dashboard</a>).
+Graphical User Interface of the VanPi system consists of 5 main screens, which are described below. The frontend is served by the Node-RED Dashboard add-on (<a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">nodered.org/node/node-red-dashboard</a>).
 
 The frontend can be reached at `http://van.pi` or with the Raspberry's standard IP address `http://192.168.4.1:1880/ui` when in Access Point mode, when it is connected to a local network it is reachable at `<RPI-IP>:1880/ui` as well as `http://vanpi.local`.
 
 ## Info
-The info screen is set to display the most needed data of your camping environment. These are four water levels, four temperatures and the status of the battery, mainly current amps, current voltage, overall capacity and state of charge.
+The info screen is set to display the most needed data of your local environment. These are four water levels, four temperatures and the status of the battery, mainly current amps, current voltage, overall capacity and state of charge.
 All given names of water levels and temperatures can be set individually via the config tab.
 
 ## Relays
-There are 8 switches (relays) implemented by default. When connected to the Pekaway Relayboard, switching the relays can be done here. The connection has to be enabled in the config tab first.
+There are 8 switches (relays) implemented by default. When connected to the VanPi Relayboard, switching the relays can be done here. The connection has to be enabled in the config tab first.
 
-Additionally (by also enabling them in the config tab), 8 Wifi-Relays (Tasmota or Shelly) can be implemented, as well as 8 dimmers via the Pekaway Mosfetboard. Once enabled they'll show up in the Relays tab and stay enabled, even after a reboot, until disabled manually.
+Additionally (by also enabling them in the config tab), 8 Wifi-Relays (Tasmota or Shelly) can be implemented, as well as 7 dimmers via the vanPi Mosfetboard "Dimmy". Once enabled they'll show up in the Relays tab and stay enabled, even after a reboot, until disabled manually.
 
 All names can be set individually in the config tab.
 
@@ -20,7 +20,7 @@ For your Wifi-Relays, please refer to the <a href="https://odoo15.pekaway.de/tut
 ## Heater
 The Heater tab features a NEST-style temperature widget (<a href="https://github.com/automatikas/Node-red-Nest-thermostat" target="_blank">initially created by automatikas on github</a>) , which will display the target temperature, the current temperature (if relevant temperature sensor is set) and the current status on/off. There are two buttons which will simply turn heating on or off, a slider where the target temperature can be adjusted and a textfield, which shows the current temperature from the chosen sensor (select the sensor in the Config tab).
 
-It also features a heating timer, with which the heating can be turned on/off at given times of the day. Please make sure to set the correct time beforehand, when your Raspberry Pi is not connected to the internet.
+It also features a heating timer, with which the heating can be turned on/off at given times of the day. Please make sure to set the correct time beforehand, either manually or have time sync activated when connected to the internet.
 
 Depending on the heating system in use, further features of the correlating system will be shown next to the timer (set your preferred heater in the Config tab).
 

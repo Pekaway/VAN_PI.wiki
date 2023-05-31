@@ -2,7 +2,7 @@
 
 
 The VanPI OS supports a bunch of existing hardware. Some of them needed a lot of reverse engineering, some of them have open protocols.
-We can connect the devices via USB or UART - [see connections](communication.md)
+We can connect the devices via USB or UART - <a href="https://github.com/Pekaway/VAN_PI/wiki/communication">see connections</a>
 
 ## Victron
 ...

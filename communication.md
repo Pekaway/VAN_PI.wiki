@@ -1,19 +1,19 @@
 # Communication
 
-The Pekaway System supports several ways of communication between devices. Please read below for detailed information.
+The VanPi system supports several ways of communication between devices. Please read below for detailed information.
 
 ## HTTP API 
  
 With the HTTP API you can get information about the states and names of switches etc., as well as change the state and rename them.
-To request the HTTP API keep in mind, that you'll need the IP-address of your Raspberry Pi device and the port for Node-Red (standard is 1880).
+To request the HTTP API keep in mind, that you'll need the IP-address of your Raspberry Pi device and the port for Node-RED (standard is 1880).
 the following requests are supported:
 
 Names:
 
   * `GET /names` - displays all names (as shown in frontend) and the respective global variables (used in backend)
   * `PUT /names/<device>/<input>/<value>` - set new names for the frontend, with `<device>` being the device you want to address, `<input>` the device number and `<value>` being the new name.
-  *  For the device you can use "relay", "wrelay", "dimmer", "level" or "temp", device number ( = `<input>`) can be 1-10
-  *  Example: `PUT http://RPI-IP:1880/names/relay/3/Lights Kitchen` - the name of relay 3 will then be shown as `Lights Kitchen` in the frontend
+    *  For the device you can use "relay", "wrelay", "dimmer", "level" or "temp", device number ( = `<input>`) can be 1-10
+    *  Example: `PUT http://RPI-IP:1880/names/relay/3/Lights Kitchen` - the name of relay 3 will then be shown as `Lights Kitchen` in the frontend
 
 Battery:
 
@@ -54,11 +54,16 @@ Dimmers:
   * `GET /dimmer` - displays all current dimmer states, same as `GET /dimmer/all`
   * `PUT /dimmer/<input>/<value>` - change the dimmer state, `<input>` can be one to eight, or 1 to 8 and `<value>` has to be a number between 0-100 (0 is off, 100 fully on)
 
+Switch all off:
+
+  * `PUT /switchall/false` - this will switch all relays, wifi-relays and dimmers off
+
+
 
 ## MQTT API
 
 A Mosquitto MQTT Broker is served on the standardport 1883. Please note that all topics and payloads are case sensitive! Also make sure there are no additional spaces in your payload.
-In the pekaway configuration tab there's a switch "Send stats via MQTT" - Turning it on will send all stats every 5min under topic `pkw/tele/#`.
+In the VanPi configuration tab there's a switch "Send stats via MQTT" - Turning it on will send all stats every 5min under the topic `pkw/tele/#`.
 Use the following topics to address your devices:
 
 Battery:
@@ -92,17 +97,21 @@ Dimmers:
 
   * `pkw/cmnd/dimmer/<input>/POWER` - publish a payload with "0" up to "100" to set the respective dimmer, with `<input>` being a number between 1 and 8
 
+  Switch all off:
+
+  * `pkw/cmnd/switchall/POWER` - publish a payload with "off" or "false to switch off all relays, wifi-relays and dimmers
+
 
 ## Homebridge
 
-Homebridge is included in the Pekaway image and runs by default. You can turn it off in the config tab. The reason having it run by default is simply that on the very first boot it generates a new pin number.
-The pin can be shown in the frontend GUI (config tab) or you can reach the Homebridge admin panel on its standard port 8581 with default login credentials being admin:pekawayfetzt. When your Raspberry Pi is in Access Point mode, Homebridge can also be reached at http://homebridge.van.pi (via nginx). If you turn Homebridge off it will stay deactivated even after reboot, until you turn it back on.
+Homebridge is included in the VanPi image and runs by default. You can turn it off in the config tab. The reason having it run by default is simply that on the very first boot it generates a new pin number.
+The pin can be displayed in the frontend GUI (config tab) or you can reach the Homebridge admin panel on its standard port 8581 with default login credentials being admin:pekawayfetzt. When your Raspberry Pi is in Access Point mode, Homebridge can also be reached at http://homebridge.peka.way (via nginx). If you turn Homebridge off it will stay deactivated even after reboot, until you turn it back on.
 
 ## USB Serial & MULTIUART
  
-Since many devices are using a serial interface to exchange data, the Pekaway system can connect to 2 USB-serial-adapters. Supported devices can be set via the frontend in the config tab. It is important to understand that the different devices are using different current levels!
+Since many devices are using a serial interface to exchange data, the VanPi system can connect to 2 USB-serial-adapters. Supported devices can be set via the frontend in the config tab. It is important to understand that the different devices are using different current levels!
 
-On the Pekaway circuit boards we also brought out the UART3 port of the Raspberry Pi, which can be used for communication. We describe this port as "MULTIUART" and it can be connected to with a JST-PH (4 pin) plug.
+On the VanPi circuit boards we also brought out the UART3 port of the Raspberry Pi, which can be used for communication. We describe this port as "MULTIUART" and it can be connected to with a JST-PH (4 pin) plug.
 
 ==MULTIUART can only handle 3.3V and max amps of 50mA!==
 
@@ -117,7 +126,7 @@ BREAKOUT UART
 
 TXD1 - GPIO14 - Pin8  DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
 RXD1 - GPIO15 - Pin10 DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
-TXD2 - GPIO0 - Pin27  conencted to raspberry zero pads 
+TXD2 - GPIO0 - Pin27  connected to raspberry zero pads 
 RXD2 - GPIO1 - Pin28  connected to raspberry zero pads
 TXD3 - GPIO5 - Pin29   - not in use
 RXD3 - GPIO4 - Pin7    - not in use
@@ -143,17 +152,17 @@ To have a stable connection between you usb-serial-adapter we setup a udev rule 
 /etc/udev/rules.d/ 
 
 
-![setupUDEV](https://odoo15.pekaway.de/web/image/1706-68677493/udev%20rules%20putty.png){ align=center loading=lazy }
+![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/miscellaneous/udev-rules-putty.png)
 
 
-![setupUDEV](https://odoo15.pekaway.de/docimages/connections/usborder.jpg){ align=center loading=lazy }
+![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/connections/usborder.jpg){ align=center loading=lazy }
  
 
 
 
 ## Victron
 
-Devices of VictronCE send their stats every second using the VE.Direct interface. Currently the Pekaway System is lny able to read and display those values.
+Devices of VictronCE send their stats every second using the VE.Direct interface. Currently the VanPi System is lny able to read and display those values.
 
 Victron Devices can be connected either via the MULTIUART or the USB interface.
 
@@ -165,7 +174,7 @@ For further details about Victron devices, Victron offers well written documenta
 
 ## Daly BMS
 
-Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the Pekaway system and can be set via the config tab.
+Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the VanPi system and can be set via the config tab.
 It will then show values for cell voltages, ampere, drift, total voltage, temperatures (only bluetooth) and state of charge.
 
 ==If Daly BMS is connected via MULTIUART, there should be at least a 1k resistor soldered into the ground wire! Otherwise the ground circuit of the BMS will be bridged and the current will flow through th MULTIUART connection!==
@@ -185,12 +194,3 @@ answer
 ## JBD BMS
 
 coming soon
-
-## EACTIVE
-
-comming soon
-
-
-
-
-
