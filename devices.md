@@ -33,6 +33,22 @@ https://github.com/schroeder-robert/vantelligence_connector
 
 ## Daly/Heyo BMS
 
+## Daly BMS
+
+Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the VanPi system and can be set via the config tab.
+It will then show values for cell voltages, ampere, drift, total voltage, temperatures (only bluetooth) and state of charge.
+
+==If Daly BMS is connected via MULTIUART, there should be at least a 1k resistor soldered into the ground wire! Otherwise the ground circuit of the BMS will be bridged and the current will flow through th MULTIUART connection!==
+
+The Daly BMS has also a sleep function when no current is flow. You can disable it in your BMS app by set the sleeptime to 15300 or 65535. 
+
+Daly Bluetooth Protocol
+
+Baudrate 9600 
+
+request frame:
+0xD2 0x03 0x00 0x00 0x00 0x3E 0xD7 0xB9
+
 ## JBD BMS
 JBD BMS can connect vie Bluetooth or wired. 
 
