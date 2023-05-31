@@ -113,6 +113,9 @@ Since many devices are using a serial interface to exchange data, the VanPi syst
 
 On the VanPi circuit boards we also brought out the UART3 port of the Raspberry Pi, which can be used for communication. We describe this port as "MULTIUART" and it can be connected to with a JST-PH (4 pin) plug.
 
+All serial configuration is done in Node-Red in the "connections flow". 
+There we bind directly all serials to Node-Red. So if you want to use a serial port on an other tool you have do deactivate or delete it in the "connections flow". The connections flow also setup the baudrates and the routing to the different device flows. 
+
 ==MULTIUART can only handle 3.3V and max amps of 50mA!==
 
 MULTIUART PORT (JST CONNECTOR) is connected to /dev/ttyAMA1  (UART5)
@@ -172,25 +175,8 @@ In our shop section we do offer USB adapters with integrated level convertes, wh
 
 For further details about Victron devices, Victron offers well written documentations regarding the protocols they are using.
 
-## Daly BMS
-
-Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the VanPi system and can be set via the config tab.
-It will then show values for cell voltages, ampere, drift, total voltage, temperatures (only bluetooth) and state of charge.
-
-==If Daly BMS is connected via MULTIUART, there should be at least a 1k resistor soldered into the ground wire! Otherwise the ground circuit of the BMS will be bridged and the current will flow through th MULTIUART connection!==
-
-The Daly BMS has also a sleep function when no current is flow. You can disable it in your BMS app by set the sleeptime to 15300 or 65535. 
-
-Daly Bluetooth Protocol
-
-Baudrate 9600 
-
-request frame:
-0xD2 0x03 0x00 0x00 0x00 0x3E 0xD7 0xB9
-
-answer
 
 
-## JBD BMS
 
-coming soon
+
+
