@@ -30,4 +30,4 @@ In the Monitor tab relevant system information is visible, such as CPU temperatu
 ## Config
 This is where all the adjustments take place. The Config tab is segmented into coinfiguration for the main system, wifi-related settings, temperatures, water levels and shunt settings. Further segments will pop up when activated, such as wifi-relays and dimmers.
 
-Since it has quite a bit to offer, we gave it its own section. Please check out the [config page](config.md)!
+Since it has quite a bit to offer, we gave it its own section. Please check out the [config page](https://github.com/Pekaway/VAN_PI/wiki/config)!
