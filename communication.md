@@ -163,17 +163,6 @@ To have a stable connection between you usb-serial-adapter we setup a udev rule 
 
 
 
-## Victron
-
-Devices of VictronCE send their stats every second using the VE.Direct interface. Currently the VanPi System is lny able to read and display those values.
-
-Victron Devices can be connected either via the MULTIUART or the USB interface.
-
-==Victron devices are using either 5V or 3.3V. It is important to not directly connect the 3.3V MULTIUART interface to a 5V device! It is crucial to have a level converter between them.==
-
-In our shop section we do offer USB adapters with integrated level convertes, which can be used with all Victron devices.!
-
-For further details about Victron devices, Victron offers well written documentations regarding the protocols they are using.
 
 
 
