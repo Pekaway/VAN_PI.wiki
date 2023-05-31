@@ -9,14 +9,14 @@ We can connect the devices via USB or UART - <a href="https://github.com/Pekaway
 Victron devices typically have two ways to communicate. 
 
 VE.Direct
--> Direct serial connection with 192008N1
--> both 5V and 3.3V levels are available 
--> data comes via ascii string every second 
--> Has already been implemented by us and the data is evaluated via the Victron Flow and assigned to the global variables. 
+* - Direct serial connection with 19200 8N1
+* - both 5V and 3.3V levels are available, so please check and maybe use a levelshifter
+* - data comes via ascii string every second 
+* - Has already been implemented by us and the data is evaluated via the Victron Flow and assigned to the global variables. 
 
 VE.BUS
--> Based on RS485 and can be implemented for example via a USB adapter. 
--> We have not implemented anything here yet. 
+* - Based on RS485 and can be implemented for example via a USB adapter. 
+* - We have not implemented anything here yet. 
 
 
 Generally this LIBRARY is used to get the data to the VAN PI system. https://flows.nodered.org/node/@victronenergy/node-red-contrib-victron
@@ -40,9 +40,9 @@ Bluetooth:
 just go to the webinterface -> Config -> system -> scan bluetooth devices and select then the MAC address from the JBD System. 
 Because a lot of companies using JBD System you can often integrate your bluetooth batterie directly.
 known jbd batteries: 
-- Liontron
-- fogstar 
-- the most "ebay" LiFePo4 batteries
+* - Liontron
+* - fogstar 
+* - the most "ebay" LiFePo4 batteries
 
 Wired: 
 
