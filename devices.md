@@ -31,8 +31,6 @@ We dont support Eactive devices yet.
 Robert Schröder has built a nice connector that also supports Eactive devices. Maybe we will adopt things there soon.
 https://github.com/schroeder-robert/vantelligence_connector
 
-## Daly/Heyo BMS
-
 ## Daly BMS
 
 Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the VanPi system and can be set via the config tab.
