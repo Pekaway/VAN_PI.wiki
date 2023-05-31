@@ -20,7 +20,7 @@ For now it only works with ESP8266 modules.
 (see [PCA INFO](https://tasmota.github.io/docs/PCA9685/))
 
 - MCP20017 is used to control the relays on the relayboard
-(see [MCP2017 INFO](https://tasmota.github.io/docs/MCP230xx/)
+(see [MCP2017 INFO](https://tasmota.github.io/docs/MCP230xx/))
 
 
 ### Changes in Tasmota firmware

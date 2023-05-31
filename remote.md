@@ -23,7 +23,7 @@ We do offer a ready to use version of the bridge in our shop at <a href="https:/
 Remote-RED is a nice tool to tunnel your dashboard directly to your smartphone. This app costs about 10$ per year, including push notifactions.
 It is easy to setup and use.
 
-see [Remote-RED Website](https://www.remote-red.com/en/home-en/){target=_blank}
+see [Remote-RED Website](https://www.remote-red.com/en/home-en/)
 
 ## VPN
 

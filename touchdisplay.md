@@ -1,6 +1,6 @@
 ﻿# Basic
 
-The Pekaway touchdisplay is based on a Nextion display with customized firmware (closed source). It connects via a serial connection to the system. For this we have developed a PCB to put the signal and power through an ethernet cable, so we only have to use a single cable for power and signal. The PCB Schematic is open source and can also be used for other serial devices. For example if can be used to connect a GPS-module. It's basically a kind of PoE (Power over Ethernet) but in a simple 12v version. You have to be careful though: ==The RJ45 display port is connected to Vin, do not connect it to a normal ethernet device. Only use it with our PCB schematic!==
+The Pekaway touchdisplay is based on a Nextion display with customized firmware (closed source). It connects via a serial connection to the system. For this we have developed a PCB to put the signal and power through an ethernet cable, so we only have to use a single cable for power and signal. The PCB Schematic is open source and can also be used for other serial devices. For example if can be used to connect a GPS-module. It's basically a kind of PoE (Power over Ethernet) but in a simple 12v version. You have to be careful though: **The RJ45 display port is connected to Vin, do not connect it to a normal ethernet device. Only use it with our PCB schematic!**
 
 ## Connection and Protocol V0.1
 
@@ -114,10 +114,9 @@ This PCB controls the power delivery (converts Vin to stable 5V) and UART commun
 
 Everything you need to build it on your own is available here, including gerbers, source files etc:
 
-[Download ZIP](https://odoo15.pekaway.de/docimages/rj45adapter/rj45_serial_power_adapter.zip){ .md-button }
 
-![Schematic](https://odoo15.pekaway.de/docimages/schematics/rj45_Serial_Power_adapter-01.jpg){ align=center loading=lazy }
-![Picture](https://odoo15.pekaway.de/docimages/rj45adapter/rj45_smt_adapter_1.png){ align=center loading=lazy }
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/rj45_Serial_Power_adapter-01.jpg)
+![Picture](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/rj45_smt_adapter_1.png)
 
 
 ## Update the display image

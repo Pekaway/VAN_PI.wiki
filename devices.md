@@ -28,7 +28,7 @@ In principle, it should also be possible to install VAN PI OS on the VENUS OS. H
 ## Eactive
 
 We dont support Eactive devices yet. 
-Robert Schröder has built a nice connector that also supports Eactive devices. Maybe we will adopt things there soon.
+Robert Schröder has built a nice connector that also supports Eactive devices. Maybe we will adopt things from there soon.
 https://github.com/schroeder-robert/vantelligence_connector
 
 ## Daly BMS
@@ -36,7 +36,7 @@ https://github.com/schroeder-robert/vantelligence_connector
 Daly BMS uses two communication protocols - bluetooth (6pin) and monit (3pin). Both protocols are built into the VanPi system and can be set via the config tab.
 It will then show values for cell voltages, ampere, drift, total voltage, temperatures (only bluetooth) and state of charge.
 
-==If Daly BMS is connected via MULTIUART, there should be at least a 1k resistor soldered into the ground wire! Otherwise the ground circuit of the BMS will be bridged and the current will flow through th MULTIUART connection!==
+**If Daly BMS is connected via MULTIUART, there should be at least a 1k resistor soldered into the ground wire! Otherwise the ground circuit of the BMS will be bridged and the current will flow through th MULTIUART connection!**
 
 The Daly BMS has also a sleep function when no current is flow. You can disable it in your BMS app by set the sleeptime to 15300 or 65535. 
 
@@ -51,26 +51,27 @@ request frame:
 JBD BMS can connect vie Bluetooth or wired. 
 
 Bluetooth: 
-just go to the webinterface -> Config -> system -> scan bluetooth devices and select then the MAC address from the JBD System. 
-Because a lot of companies using JBD System you can often integrate your bluetooth batterie directly.
-known jbd batteries: 
-* - Liontron
-* - fogstar 
-* - the most "ebay" LiFePo4 batteries
-
-Wired: 
+Go to the Webinterface -> Config -> System -> Scan Bluetooth Devices and select then the MAC address from the JBD System. 
+Because a lot of companies use JBD BMS you can often integrate your bluetooth battery directly.
+Known JBD batteries: 
+*  Liontron
+*  Fogstar 
+*  many LiFePo4 batteries from the "bay"
 
 
 ## HEATER
 
-[see heater](heater.md)
+<a href="https://github.com/Pekaway/VAN_PI/wiki/heater">go to heater</a>
 
 
 
 ## GOK Senso4s Gas Gauge (Bluetooth)
 ...
 
-## 433MHZ
+## 433MHZ *(not officially supported anymore since v1.1.0!)*
+
+please see <a href="https://github.com/Pekaway/VAN_PI/wiki/config#lfbros-obsolete-since-v110">/wiki/config#lfbros-obsolete-since-v110</a> for further details.
+
 The Relayboard has an 433mhz Port where you can place standard 433mhz receiver and sender. 
 Please check the schmatic for more facts. 
 

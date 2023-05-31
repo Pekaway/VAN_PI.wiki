@@ -2,7 +2,7 @@
 
 The VanPi system supports several ways of communication between devices. Please read below for detailed information.
 
-## HTTP API 
+## HTTP API
  
 With the HTTP API you can get information about the states and names of switches etc., as well as change the state and rename them.
 To request the HTTP API keep in mind, that you'll need the IP-address of your Raspberry Pi device and the port for Node-RED (standard is 1880).
@@ -116,7 +116,7 @@ On the VanPi circuit boards we also brought out the UART3 port of the Raspberry 
 All serial configuration is done in Node-Red in the "connections flow". 
 There we bind directly all serials to Node-Red. So if you want to use a serial port on an other tool you have do deactivate or delete it in the "connections flow". The connections flow also setup the baudrates and the routing to the different device flows. 
 
-==MULTIUART can only handle 3.3V and max amps of 50mA!==
+**MULTIUART can only handle 3.3V and max amps of 50mA!**
 
 MULTIUART PORT (JST CONNECTOR) is connected to /dev/ttyAMA1  (UART5)
 BREAKOUT UART 
@@ -158,7 +158,7 @@ To have a stable connection between you usb-serial-adapter we setup a udev rule 
 ![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/miscellaneous/udev-rules-putty.png)
 
 
-![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/connections/usborder.jpg){ align=center loading=lazy }
+![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/connections/usborder.jpg)
  
 
 
@@ -169,7 +169,7 @@ Devices of VictronCE send their stats every second using the VE.Direct interface
 
 Victron Devices can be connected either via the MULTIUART or the USB interface.
 
-==Victron devices are using either 5V or 3.3V. It is important to not directly connect the 3.3V MULTIUART interface to a 5V device! It is crucial to have a level converter between them.==
+**Victron devices are using either 5V or 3.3V. It is important to not directly connect the 3.3V MULTIUART interface to a 5V device! It is crucial to have a level converter between them.**
 
 In our shop section we do offer USB adapters with integrated level convertes, which can be used with all Victron devices.!
 

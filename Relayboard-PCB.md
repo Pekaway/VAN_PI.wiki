@@ -1,72 +1,57 @@
 # Relayboard - Hardware
 
-![Pekaway Relayboard](https://odoo15.pekaway.de/docimages/relayboard/relayboard1.png){ align=center loading=lazy }
+![Pekaway Relayboard](https://github.com/Pekaway/VAN_PI/blob/main/assets/relayboard/relayboard1.png)
 
 ## Hardware Facts
 
 
-DC Input: 8-16V <br>
-4x Omron NC/NO Relays <br>
-4x Omron NO Relays <br>
-4x Water Level Ports <br>
-RJ11 Shunt Connector <br>
-RJ45 Display Connector <br>
-40 Pin Raspberry Header <br>
-40 pin Raspberry Zero2 Pads <br>
-Wemos d1 footprint connector <br>
-DS18B20 Port - with potentiometer pull up  <br>
-MCP23017 I2C Controller <br>
-2x ADS1115 I2C ADC - Waterlevel & Shunt <br>
-RF433mhz Module pin header <br>
-I2C JST connector <br>
-Multiuart JST Connector <br>
-i2c & uart breakouts <br>
-Dip Switch - Relay bridge switch <br>
+DC Input: 8-16V
+4x Omron NC/NO Relays
+4x Omron NO Relays
+4x Water Level Ports
+RJ11 Shunt Connector
+RJ45 Display Connector
+40 Pin Raspberry Header
+40 pin Raspberry Zero2 Pads
+Wemos d1 footprint connector
+DS18B20 Port - with potentiometer pull up
+MCP23017 I2C Controller
+2x ADS1115 I2C ADC - Waterlevel & Shunt
+RF433mhz Module pin header
+I2C JST connector
+Multiuart JST Connector
+i2c & uart breakouts
+Dip Switch - Relay bridge switch
 
+## Supported Raspberry Pi
 
+We support all Raspberry Pi 4 and the Raspberry Zero2. (You can solder the Zero2 directly to the board to get a very reliable connection)
+If you want to use an older Raspberry Pi 3 it is possible, there is an extra image available, but without some features and no updates.
 
+## Schematic
 
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-01.j.jpg)
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-02.jpg)
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-03.jpg)
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-04.jpg)
 
-## Supported Raspberrys
+[Download PDF](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics//VanPi_Relayboard_V1.pdf)
 
-We support all Raspberry 4 and the Raspberry Zero2. (You can solder the Zero2 directly to the board to get a extrem reliable connection) 
-If you want to use an older Raspberry 3 is these possible we had a special image for that but without some features and no updates. 
+## 3D Print Data
 
-
-## Schematic 
-
-
-![Schematic](https://odoo15.pekaway.de/docimages/schematics/Relayboard-01.jpg){ align=center loading=lazy }
-![Schematic](https://odoo15.pekaway.de/docimages/schematics/Relayboard-02.jpg){ align=center loading=lazy }
-![Schematic](https://odoo15.pekaway.de/docimages/schematics/Relayboard-03.jpg){ align=center loading=lazy }
-![Schematic](https://odoo15.pekaway.de/docimages/schematics/Relayboard-04.jpg){ align=center loading=lazy }
-
-[Download PDF](https://odoo15.pekaway.de/docimages/schematics/VanPi_Relayboard_V1.pdf){ .md-button }
-
-## 3D Print Data 
-
+You can find our open source 3D printable designs on our <a href="https://www.thingiverse.com/pekaway/designs">thingiverse page</a>.
 
 ## Wemos Support
 
-Our software und system is focused on the raspberry hardware. But we had add also a wemos footprint. So you can use some features als with a wemos esp32/8266. <br>
-[see PekawayMOTA](pekawayMOTA.md)
+Our software und system is focused on the Raspberry Pi hardware. We also added also a Wemos footprint, so you can use some features with a wemos esp32/8266 too. <br>
 
-For now we have only the tasmota based firmeware PekaMota for the wemos. <br>
+([see PekawayMOTA](https://github.com/Pekaway/VAN_PI/wiki/pekawayMOTA))
 
-features pekaMota: 
+Features pekawayMota:
+- controlling the Relays<br>
+- reading temperatures<br>
+- reading ads1115 sensor values (waterlevel) <br>
 
-controlling the Relays<br>
-reading temperature<br>
-reading ads1115 sensor values (waterlevel) <br>
-
-
-features planed: 
-shunt measurement<br>
-custom webinterface<br>
-
-
-
-
- 
-
-
+Features planned:
+- shunt measurement<br>
+- custom webinterface<br>

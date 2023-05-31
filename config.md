@@ -15,7 +15,7 @@ You'll find a dropdown menu for connected devices on all four USB ports of your 
 
 The dropwdown menu for 'Main BattData' is very important to set, otherwise your battery data may not be shown correctly!
 
-#### LFBros (obsolete since v1.1.0!)
+#### LFBros *(obsolete since v1.1.0!)*
 
 It is possible to connect an LFBros Heater, controlled with a 433MHz remote control. For that you will need a 433Mhz sender & receiver connected to your Raspberry Pi. Furthermore the software WiringPi is required. Keep in mind that this is not longer supported and will need some adjustments done by yourself, so be sure to know what you are doing! In Node-RED the flow LFBros is inactive by default and needs to be activated. Once that is done, you can train the commands with your LFBros remote control and save them to the system. Once trained, the 433Mhz receiver can be disconnected, keep the sender connected to be able to send commands.
 
@@ -32,7 +32,7 @@ The version number typically is v1.1.0 with the first number indicating the need
 
 Any update will also automatically copy the existing flow-file and save them as a backup at ~/pekaway/nrbackups, so that you can always go back. Should Node-RED break, you'll need to copy these backup files to the correct path (~/.node-red) by hand and restart the Node-RED service with 'sudo systemctl restart nodered.service' (or reboot the whole system).
 
-##### USB device (obsolete since v1.1.0!)
+##### USB device *(obsolete since v1.1.0!)*
 
 When your RPI is not connected to the internet, you can download the latest flows from <a href="https://vanpi.de/pages/downloads" target="_blank">https://vanpi.de/pages/downloads</a> and copy the .json-file onto a USB-drive. Connect it to the RPI, click on update device list and select the device and update file, then click on update. The new flows will be copied to the system and Node-RED will restart. Please be advised, should the new flows need further system packages or npm packages, Node-RED may break unless you install these packages manually!
 

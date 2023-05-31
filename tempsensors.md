@@ -5,7 +5,7 @@ We are using DS18B20 digital temperature senors. These are connect to the 1-wire
 
 ## Schematic
 
-[see relayboard schematic](relayboard.md)
+[see relayboard schematic](https://github.com/Pekaway/VAN_PI/wiki/Relayboard-PCB)
 
 
 ## Node-RED Node
