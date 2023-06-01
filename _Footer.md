@@ -1,1 +1,1 @@
-<a href="https://vanpi.de">Homepage</a> --- <a href="https://forum.pekaway.de">Forum</a> --- <a href="https://vanpi.de/pages/contact">Contact</a>
+<p style="text-align: center;"> <a href="https://vanpi.de">Homepage</a> --- <a href="https://forum.pekaway.de">Forum</a> --- <a href="https://vanpi.de/pages/contact">Contact</a></p>
