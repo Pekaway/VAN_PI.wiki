@@ -1,27 +1,39 @@
 # Overview
-### [Quick start](Quick-start)	 
+ [Quickstart](quickstart)
 
- [Examples](Examples)	
+# User Interface
+ [Webinterface](webinterface)
 
- [Features](Features)	
+ [Waterlevels](waterlevels)
 
-# Test Design	
- [Interfaces](Interfaces)
+ [Tempsensors](tempsensors)
 
- [XML specification](XML-specification)	
+ [Wifi](wifi)
 
- [Test_create tool](Test_create-tool)	
+[GPS](gps)
 
-# Running a test	
- [Local test](Local-test)	
+[Config](config)
 
- [Remote test](Remote-test)	
+# Devices
+ [Touchdisplay](touchdisplay)
 
- [Pooling tests](Pooling-tests)	
+ [Shunt](shunt)
 
- [Sample rate](Sample-rate)	
+ [Heater](heater)
 
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
+ [Supported devices](devices)
 
- [Troubleshooting](Troubleshooting)
+ [Wifi-Relays](wifi_relays)
+
+# Other
+ [Communication/API](communication)
+
+ [PekawayMOTA](pekawaymota)
+
+ [Remote](remote)
+
+ [Relayboard PCB](relayboard-pcb)
+
+ [Dimmy PCB](dimmy-pcb)
+
+ [Dimensions](dimensions)
