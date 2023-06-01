@@ -34,7 +34,7 @@ Any update will also automatically copy the existing flow-file and save them as 
 
 ##### USB device *(obsolete since v1.1.0!)*
 
-When your RPI is not connected to the internet, you can download the latest flows from <a href="https://vanpi.de/pages/downloads" target="_blank">https://vanpi.de/pages/downloads</a> and copy the .json-file onto a USB-drive. Connect it to the RPI, click on update device list and select the device and update file, then click on update. The new flows will be copied to the system and Node-RED will restart. Please be advised, should the new flows need further system packages or npm packages, Node-RED may break unless you install these packages manually!
+When your RPI is not connected to the internet, you can download the latest flows from <a href="https://downloads.vanpi.de" target="_blank">downloads.vanpi.de</a> and copy the .json-file onto a USB-drive. Connect it to the RPI, click on update device list and select the device and update file, then click on update. The new flows will be copied to the system and Node-RED will restart. Please be advised, should the new flows need further system packages or npm packages, Node-RED may break unless you install these packages manually!
 
 ##### Internet
 
@@ -102,4 +102,4 @@ Should you use the VanPi shunt, activate it here and calibrate it based on the b
 
 ## Debug
 
-In the debug you can find several standard debug commands, of which we thought that they might come in handy. 
+In the debug you can find several standard debug commands, of which we thought that they might come in handy.

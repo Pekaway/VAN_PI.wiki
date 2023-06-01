@@ -15,7 +15,7 @@ Additionally (by also enabling them in the config tab), 8 Wifi-Relays (Tasmota o
 
 All names can be set individually in the config tab.
 
-For your Wifi-Relays, please refer to the <a href="https://odoo15.pekaway.de/tutorial-wifi-relays" target="_blank">Wifi-Relays (MQTT) Tutorial</a>. Since the topics for Shelly's MQTT function are hardcoded, you'll have to determine which firmware you are using. To do so, open the Config tab and look for the button `Set WRelay Firmware` (under the Wifi-Relays names). MQTT topics will be set accordingly.
+For your Wifi-Relays, please refer to the <a href="https://vanpi.de/blogs/tutorials/wifi-relays-einbinden-mqtt" target="_blank">Wifi-Relays (MQTT) Tutorial</a>. Since the topics for Shelly's MQTT function are hardcoded, you'll have to determine which firmware you are using. To do so, open the Config tab and look for the button `Set WRelay Firmware` (under the Wifi-Relays names). MQTT topics will be set accordingly.
 
 ## Heater
 The Heater tab features a NEST-style temperature widget (<a href="https://github.com/automatikas/Node-red-Nest-thermostat" target="_blank">initially created by automatikas on github</a>) , which will display the target temperature, the current temperature (if relevant temperature sensor is set) and the current status on/off. There are two buttons which will simply turn heating on or off, a slider where the target temperature can be adjusted and a textfield, which shows the current temperature from the chosen sensor (select the sensor in the Config tab).

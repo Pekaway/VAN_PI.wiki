@@ -35,7 +35,7 @@ To make it easy for you we preconfigured the settings directly in Tasmota. Basic
 
 ## Flashing PekawayMOTA
 
-[Download Firmware](https://vanpi.de/pages/downloads)
+[Download Firmware](https://downloads.vanpi.de)
 
 <a href="https://flashesp.pekaway.de" target="_blank">Webinstaller</a>
 

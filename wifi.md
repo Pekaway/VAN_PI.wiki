@@ -1,7 +1,7 @@
 # Wifi
 
 As default VanPI will boot an AccessPoint (SSID: 'VanPI_xxx', passphrase: 'pekawayfetzt' - On versions older than v1.0.0 it is SSID: 'PekawayControl_xxx' with password 'pekawayfetzt').<br>
-You can connect to it via any device you want. To reach the webinterface, simply go to 'http://van.pi' (below version v1.0.0 use 'http://peka.way') or 'http://192.168.4.1:1880/ui'. 
+You can connect to it via any device you want. To reach the webinterface, simply go to 'http://van.pi' (below version v1.0.0 use 'http://peka.way') or 'http://192.168.4.1:1880/ui'.
 (Important: Most Android phones will ask you if you want to keep the connection alive, as it is not connected to the internet. You will have to keep that connection.)
 
 ## Join existing Wifi

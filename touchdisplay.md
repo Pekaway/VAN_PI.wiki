@@ -122,7 +122,7 @@ Everything you need to build it on your own is available here, including gerbers
 ## Update the display image
 
 To update the display firmware you'll need a MicroSD card.
-All update information and downloads are accessible at [downloads.pekaway.de](https://downloads.pekaway.de){target=_blank}
+All update information and downloads are accessible at [downloads.vanpi.de](https://downloads.vanpi.de)
 
 Download the the latest *.tft file and but it to the root folder of your SD-Card. There may be problems on Apple devices because of the mirror file... Please try a Linux or Windows machine.
 Put the SD-card into the display and power it up. The flashing will start. After this is done, remove the SD-card and turn the Display back on.
@@ -137,12 +137,11 @@ We are working on an open source-basic display image which you can use with your
 
 ## 3D Print Data
 
-![Picture](https://forum.pekaway.de/uploads/default/optimized/1X/b17a1872b260f65196f7677220f7b83819e0afe9_2_1035x436.jpeg){ align=center loading=lazy }
-
+![Picture](https://forum.pekaway.de/uploads/default/optimized/1X/b17a1872b260f65196f7677220f7b83819e0afe9_2_1035x436.jpeg)
 
 All 3D parts done by the community and by us will be collectively shared on thingiverse:
 
-[Pekaway Thingiverse](https://www.thingiverse.com/pekaway/designs){target=_blank}
+[Pekaway Thingiverse](https://www.thingiverse.com/pekaway/designs)
 
 
 ## RaspberryPI4 UART overview

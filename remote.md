@@ -13,7 +13,7 @@ To download the app for your smartphone:
 <a href="https://apps.apple.com/de/app/van-pi-iot-bridge/id1623392958" target="_blank">Apple AppStore</a>
 (These mobile apps are not open source!)
 
-The C++ code used by the bridge is closed source for now (you may be able to use it with your own simcard and custom setup in the future. To use it with a custom built setup you will need an available MQTT-Broker (e.g. installed on a VPS).
+The C++ code used by the bridge is closed source for now (you may be able to use it with your own simcard and custom setup in the future). To use it with a custom built setup you will need an available MQTT-Broker (e.g. installed on a VPS).
 
 We do offer a ready to use version of the bridge in our shop at <a href="https://vanpi.de" target="_blank">vanpi.de</a>. Including the hardware and an IoT-SimCard. 
 

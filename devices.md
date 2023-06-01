@@ -27,7 +27,7 @@ In principle, it should also be possible to install VAN PI OS on the VENUS OS. H
 
 ## Eactive
 
-We dont support Eactive devices yet. 
+We dont support Eactive devices yet.
 Robert Schröder has built a nice connector that also supports Eactive devices. Maybe we will adopt things from there soon.
 https://github.com/schroeder-robert/vantelligence_connector
 
@@ -42,20 +42,20 @@ The Daly BMS has also a sleep function when no current is flow. You can disable 
 
 Daly Bluetooth Protocol
 
-Baudrate 9600 
+Baudrate 9600
 
 request frame:
 0xD2 0x03 0x00 0x00 0x00 0x3E 0xD7 0xB9
 
 ## JBD BMS
-JBD BMS can connect vie Bluetooth or wired. 
+JBD BMS can connect vie Bluetooth or wired.
 
-Bluetooth: 
+Bluetooth:
 Go to the Webinterface -> Config -> System -> Scan Bluetooth Devices and select then the MAC address from the JBD System. 
 Because a lot of companies use JBD BMS you can often integrate your bluetooth battery directly.
-Known JBD batteries: 
+Known JBD batteries:
 *  Liontron
-*  Fogstar 
+*  Fogstar
 *  many LiFePo4 batteries from the "bay"
 
 
@@ -76,10 +76,10 @@ Known JBD batteries:
 
 please see <a href="https://github.com/Pekaway/VAN_PI/wiki/config#lfbros-obsolete-since-v110">/wiki/config#lfbros-obsolete-since-v110</a> for further details.
 
-The Relayboard has an 433mhz Port where you can place standard 433mhz receiver and sender. 
-Please check the schmatic for more facts. 
+The Relayboard has an 433mhz Port where you can place standard 433mhz receiver and sender.
+Please check the schmatic for more facts.
 
-We used "wiring pi" in older versions to control the LF Bros Heater system. But we had problems with the other GPIOs, so after V1.1.0 wiring pi is not installed anymore. You can find the LF BROS Flow in node-red, it's just disabled. 
+We used "wiring pi" in older versions to control the LF Bros Heater system. But we had problems with the other GPIOs, so after V1.1.0 wiring pi is not installed anymore. You can find the LF BROS Flow in node-red, it's just disabled.
 
 
 
