@@ -50,7 +50,7 @@ Your 'User Data' are all data you set in the config of the system, for example w
 
 ### RPI
 
-In this section you'll find the option to use network time sync. The correct time is important to control the heaters timebased, obviously... So either you're connected to the internet, or you deactivate network time sync and set the system time yourself via ssh. Also, if the time is not set, any charts (Monitor tab) will not be shown correctly. 
+In this section you'll find the option to use network time sync. The correct time is important to control the heaters timebased, obviously... So either you're connected to the internet, or you deactivate network time sync and set the system time yourself via ssh. Also, if the time is not set, any charts (Monitor tab) will not be shown correctly.
 
 The button to resize the filesystem should not be needed, but here's what it does: When you download an RPI image from our website, it is usually around 1-2GB in size. Now you flash it to a SD-Card, which should be greater in size, like 16GB or 32GB. On the first boot, the filesystem will be expanded to the size of the card. If for any reason that will not happen correctly, 'Resize filesystem' will trigger a command ('sudo raspi-config --expand-rootfs') to do exactly that and reboot.
 

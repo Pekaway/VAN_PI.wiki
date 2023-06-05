@@ -1,1 +1,1 @@
-<p style="text-align: center;"> <a href="https://vanpi.de">Homepage</a> --- <a href="https://forum.pekaway.de">Forum</a> --- <a href="https://vanpi.de/pages/contact">Contact</a></p>
+<p style="text-align: center;"> <a target="_blank" href="https://forum.pekaway.de/">Forum</a> --- <a target="_blank" href="https://instagram.com/peka.way">Instagram</a> --- <a target="_blank" href="https://vanpi.de">Homepage</a> --- <a href="https://www.youtube.com/channel/UCS6Vaan7JFox6euCvOEycmA">YouTube</a> --- <a href="https://vanpi.de/pages/contact">Contact</a></p>
