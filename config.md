@@ -19,7 +19,7 @@ The dropwdown menu for 'Main BattData' is very important to set, otherwise your 
 
 It is possible to connect an LFBros Heater, controlled with a 433MHz remote control. For that you will need a 433Mhz sender & receiver connected to your Raspberry Pi. Furthermore the software WiringPi is required. Keep in mind that this is not longer supported and will need some adjustments done by yourself, so be sure to know what you are doing! In Node-RED the flow LFBros is inactive by default and needs to be activated. Once that is done, you can train the commands with your LFBros remote control and save them to the system. Once trained, the 433Mhz receiver can be disconnected, keep the sender connected to be able to send commands.
 
-####Flashtool
+#### Flashtool
 
 The flashtool is a different set of Node-RED flows. If you start it, the system copies the flashtool flows into Node-Red and restarts the Node-RED service. You will then be able to flash our preconfigured Tasmota firmware to your Wemos D1 mini.
 When leaving the flashtool, the original flows will be reloaded and Node-RED will restart again.
@@ -30,7 +30,7 @@ The version number indicates the need for new packages and/or hardware. Especial
 
 The version number typically is v1.1.0 with the first number indicating the need for a completely new image to be downloaded and flashed, since this means we have updated the needed hardware. The second number indicates the need for new packages, you can check the <a href="https://github.com/Pekaway/VAN_PI/blob/main/VanPi-OS/changelog" target="_blank">changelog here</a> and see the needed packages <a href="https://github.com/Pekaway/VAN_PI/blob/main/VanPi-OS" target="_blank">here</a>, with package.json being npm packages (to be installed in the local Node-RED folder) and packages.txt being system packages (to be installed via apt-get/apt). The last number indicates a change of the flow files, these can be safely updated without troubles.
 
-Any update will also automatically copy the existing flow-file and save them as a backup at ~/pekaway/nrbackups, so that you can always go back. Should Node-RED break, you'll need to copy these backup files to the correct path (~/.node-red) by hand and restart the Node-RED service with 'sudo systemctl restart nodered.service' (or reboot the whole system).
+Any update will also automatically copy the existing flow-file and save them as a backup at \~/pekaway/nrbackups, so that you can always go back. Should Node-RED break, you'll need to copy these backup files to the correct path (\~/.node-red) by hand and restart the Node-RED service with 'sudo systemctl restart nodered.service' (or reboot the whole system).
 
 ##### USB device *(obsolete since v1.1.0!)*
 

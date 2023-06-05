@@ -30,7 +30,7 @@ If you want to use an older Raspberry Pi 3 it is possible, there is an extra ima
 
 ## Schematic
 
-![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-01.j.jpg)
+![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-01.jpg)
 ![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-02.jpg)
 ![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-03.jpg)
 ![Schematic](https://github.com/Pekaway/VAN_PI/blob/main/assets/schematics/Relayboard-04.jpg)
