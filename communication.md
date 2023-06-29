@@ -127,17 +127,17 @@ BREAKOUT UART
 
 (RPI3 and Zero2 can only use UART1)
 
-TXD1 - GPIO14 - Pin8  DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
-RXD1 - GPIO15 - Pin10 DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO
-TXD2 - GPIO0 - Pin27  connected to raspberry zero pads
-RXD2 - GPIO1 - Pin28  connected to raspberry zero pads
-TXD3 - GPIO5 - Pin29   - not in use
-RXD3 - GPIO4 - Pin7    - not in use
-TXD4 - GPIO8 - Pin24 connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW
-RXD4 - GPIO9 - Pin21  connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW
-TXD5 - GPIO12 - Pin32 Relayboard breakout TX5 RX5 + MultiUart
-RXD5 - GPIO13 - Pin33 Relayboard breakout TX5 RX5 + MultiUart
-
+TXD1 - GPIO14 - Pin8  DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO <br>
+RXD1 - GPIO15 - Pin10 DISPLAY  - UART1 TX1 RX1 BREAKOUT WHEN RASPBERRY ZERO <br>
+TXD2 - GPIO0 - Pin27  connected to raspberry zero pads <br>
+RXD2 - GPIO1 - Pin28  connected to raspberry zero pads <br>
+TXD3 - GPIO5 - Pin29   - not in use<br>
+RXD3 - GPIO4 - Pin7    - not in use<br>
+TXD4 - GPIO8 - Pin24 connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW<br>
+RXD4 - GPIO9 - Pin21  connected to wemos esp port and breakout RX2 TX2 NOT WORKING NOW<br>
+TXD5 - GPIO12 - Pin32 Relayboard breakout TX5 RX5 + MultiUart<br>
+RXD5 - GPIO13 - Pin33 Relayboard breakout TX5 RX5 + MultiUart<br>
+_____________________________________
 
 On our first PCBs (the blue ones) we used UART3 for the Multiuart.
 
