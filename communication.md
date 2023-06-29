@@ -144,15 +144,15 @@ On our first PCBs (the blue ones) we used UART3 for the Multiuart.
 
 To use these hardware UART you have to setup the "dtoverlay=uart2,uart3,uart4,uart5" on the boot/config.txt.
 
-On the VANPI IMAGE we are using only UART5 because of software problems. This will be fixed soon.
+On the VANPI IMAGE we are using only UART5 for now.
  
 
 
 ### USB SERIAL
 
-To have a stable connection between you usb-serial-adapter we setup a udev rule to bind the specific usb-ports on the PI to a fixed serial device name. If you dont have fixed names for it sometimes after rebooting the system the connection where swapped.
+To have a stable connection to usb-serial-adapters we setup a udev rule to bind the specific usb-ports on the Pi to a fixed serial device name. If you don't have fixed names for them, sometimes after rebooting the system the connections where swapped.
 
-/etc/udev/rules.d/
+The udev rules are located in */etc/udev/rules.d/*
 
 
 ![setupUDEV](https://github.com/Pekaway/VAN_PI/blob/main/assets/miscellaneous/udev-rules-putty.png)
@@ -165,7 +165,7 @@ To have a stable connection between you usb-serial-adapter we setup a udev rule 
 
 ## Victron
 
-Devices of VictronCE send their stats every second using the VE.Direct interface. Currently the VanPi System is lny able to read and display those values.
+Devices of VictronCE send their stats every second using the VE.Direct interface. Currently the VanPi System is only able to read and display those values.
 
 Victron Devices can be connected either via the MULTIUART or the USB interface.
 
@@ -173,4 +173,4 @@ Victron Devices can be connected either via the MULTIUART or the USB interface.
 
 In our shop section we do offer USB adapters with integrated level convertes, which can be used with all Victron devices.!
 
-For further details about Victron devices, Victron offers well written documentations regarding the protocols they are using.
+For further details about Victron devices, Victron offers well written documentations regarding the protocols in usage.
