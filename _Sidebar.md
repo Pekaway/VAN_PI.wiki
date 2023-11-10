@@ -4,7 +4,7 @@
 # User Interface
  [Webinterface](webinterface)
 
- [Waterlevels](waterlevels)
+ [Water Levels](waterlevels)
 
  [Tempsensors](tempsensors)
 
