@@ -11,7 +11,7 @@ All given names of water levels and temperatures can be set individually via the
 ## Relays
 There are 8 switches (relays) implemented by default. When connected to the VanPi Relayboard, switching the relays can be done here. The connection has to be enabled in the config tab first.
 
-Additionally (by also enabling them in the config tab), 8 Wifi-Relays (Tasmota or Shelly) can be implemented, as well as 7 dimmers via the vanPi Mosfetboard "Dimmy". Once enabled they'll show up in the Relays tab and stay enabled, even after a reboot, until disabled manually.
+Additionally (by also enabling them in the config tab), 8 Wifi-Relays (Tasmota or Shelly) can be implemented, as well as 7 dimmers via the VanPi Mosfetboard "[Dimmy](https://pekaway.de/collections/alle-produkte/products/van-pi-dimmy-pcb)". Once enabled they'll show up in the Relays tab and stay enabled, even after a reboot, until disabled manually.
 
 All names can be set individually in the config tab.
 
@@ -31,3 +31,5 @@ In the Monitor tab relevant system information is visible, such as CPU temperatu
 This is where all the adjustments take place. The Config tab is segmented into coinfiguration for the main system, wifi-related settings, temperatures, water levels and shunt settings. Further segments will pop up when activated, such as wifi-relays and dimmers.
 
 Since it has quite a bit to offer, we gave it its own section. Please check out the [config page](https://github.com/Pekaway/VAN_PI/wiki/config)!
+
+See Config in [Demo](https://demo.pekaway.de/#!/9?socketid=Jb3xWYAzrwtUPgU8AAA2)
