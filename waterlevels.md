@@ -34,7 +34,7 @@ set follwing jumpers:
 
 ## Flow-Sensors
 ### In Progress…
-In the meantime, you can read [this tutorial](https://pekaway.de/blogs/tutorials/flowsensoren-in-van-pi-einbinden-filter-durchfluss-messen?_pos=1&_sid=3d7301791&_ss=r)
+In the meantime, you can read [this tutorial](https://pekaway.de/blogs/tutorials/flowsensoren-in-van-pi-einbinden-filter-durchfluss-messen)
 
  
 # Software
