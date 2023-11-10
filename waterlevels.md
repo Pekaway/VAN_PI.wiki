@@ -31,6 +31,11 @@ set follwing jumpers:
 
 [Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/van-pi-tankgeber-treibstoff-wasser-0-190-ohm)
 
+
+## Flow-Sensors
+## In Progress…
+In the meantime, you can read [this tutorial](https://pekaway.de/blogs/tutorials/flowsensoren-in-van-pi-einbinden-filter-durchfluss-messen?_pos=1&_sid=3d7301791&_ss=r)
+
  
 # Software
 
