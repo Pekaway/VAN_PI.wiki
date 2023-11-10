@@ -15,6 +15,8 @@ remove follwing jumpers:
 - jp3 - adc4 <br>
 - jp4 - adc3 <br>
 
+[Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/votronic-tankelektrode-15-50k-5545)
+
 
 ## Resistance sensors
 
