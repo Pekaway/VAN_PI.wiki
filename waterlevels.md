@@ -28,6 +28,9 @@ set follwing jumpers:
 - jp2 - adc1 <br>
 - jp3 - adc4 <br>
 - jp4 - adc3 <br>
+
+[Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/van-pi-tankgeber-treibstoff-wasser-0-190-ohm)
+
  
 # Software
 
