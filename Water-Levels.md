@@ -1,6 +1,6 @@
-## Water Level Measuring
+# Water Level Measuring
 
-# Hardware
+## Hardware
 
 ADS1115 at adress 0x48 on I2C
 
