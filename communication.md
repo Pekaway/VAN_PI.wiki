@@ -173,4 +173,6 @@ Victron Devices can be connected either via the MULTIUART or the USB interface.
 
 In our shop section we do offer USB adapters with integrated level convertes, which can be used with all Victron devices.!
 
+Victron USB adapter in [our Shop](https://pekaway.de/products/van-pi-usb-jst-fur-victron?_pos=1&_psq=vic&_ss=e&_v=1.0).
+
 For further details about Victron devices, Victron offers well written documentations regarding the protocols in usage.
