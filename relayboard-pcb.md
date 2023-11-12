@@ -43,7 +43,7 @@ You can find our open source 3D printable designs on our <a href="https://www.th
 
 ## Wemos Support
 
-Our software und system is focused on the Raspberry Pi hardware. We also added also a Wemos footprint, so you can use some features with a wemos esp32/8266 too. <br>
+Our software und system is focused on the Raspberry Pi hardware. We also added a Wemos footprint, so you can use some features with a wemos esp32/8266 too. <br>
 
 ([see PekawayMOTA](https://github.com/Pekaway/VAN_PI/wiki/pekawayMOTA))
 
