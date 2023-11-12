@@ -33,10 +33,10 @@ the system activate the heater and set the runtime do 255min (max runtime). The 
 
 ttl 5v halfduplex - one wire
 We are using an Arduino Nano
-please check our website for the tutorial.
+You can read [this tutorial](https://pekaway.de/blogs/tutorials/china-diesel-heater-adapter-bauen?_pos=1&_psq=china&_ss=e&_v=1.0) on our Website
 
 
 ## Truma
-you can check this.
-https://github.com/mc0110/inetbox2mqtt <br>
+In Progress...<br>
 It is not yet implemented!
+you can check [this](https://github.com/mc0110/inetbox2mqtt)
