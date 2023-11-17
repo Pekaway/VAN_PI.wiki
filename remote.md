@@ -28,3 +28,5 @@ see [Remote-RED Website](https://www.remote-red.com/en/home-en/)
 ## VPN
 
 Of course you can also use an VPN to connect your system. Quite often there may be problems with shared ip-adresses on LTE connections, which makes it not that easy to connect your VPN. Please also keep in mind to secure your system accordingly when using VPN. ^^Only do this when you know what you are doing!^^
+
+Instructions [DE](https://github.com/Pekaway/VAN_PI/blob/6869ff27c67b412fc6be6f3da0981f7743720a25/Manual/VPN/VPN_DE.pdf) [ENG](https://github.com/Pekaway/VAN_PI/blob/6869ff27c67b412fc6be6f3da0981f7743720a25/Manual/VPN/VPN_ENG.pdf)
