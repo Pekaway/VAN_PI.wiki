@@ -34,6 +34,11 @@ Heater:
   * `PUT /heater/<truefalse>/<temp>` - turns the heater on or off with a target temperature in Celsius, `<temp>` has to be set to a number between 12 and 35
   * `PUT /heater/<truefalse>/<temp>/<time>` - turns the heater on or off, with a target temperature and a timer in minutes, `<time>` has to be a number between 1 and 600. Notice that there is no timer counting down in the frontend, it only runs in the backend.
 
+  Autoterm specific endpoints (experimental):
+
+* `PUT /autoterm/<ventilation_heatingpower>/<value>` - Set Ventilation or Heatingpower with a value between 0 and 10. `<ventilation_heatingpower>` must either be "ventilation" or "heatingpower".
+
+
 Relays:
 
   * `GET /relay/<input>` - displays current relay state of choosen relay, `<input>` can be one to ten, or 1 to 10 or all
@@ -84,6 +89,10 @@ Heater:
   * `pkw/cmnd/heater/POWER` - publish a payload with "on" or "off" to this topic to turn the heater on or off
   * `pkw/cmnd/heater/POWER/<temp>` - publish a payload with "on" or "off" to this topic to turn the heater on or off with `<temp>` being the desired temperature from 12 to 35 in Celsius
   * `pkw/cmnd/heater/POWER/<temp>/<time>` - publish a payload with "on" or "off" to this topic to turn the heater on or off with a target temperature and a timer in minutes, `<time>` has to be a number between 1 and 600. Notice that there is no timer counting down in the frontend, it only runs in the backend.
+
+Autoterm specific endpoints (experimental):
+
+  * `pkw/cmnd/heater/autoterm/<ventilation_heatingpower>/<value>` - Set Ventilation or Heatingpower with a value between 0 and 10. `<ventilation_heatingpower>` must either be "ventilation" or "heatingpower".
 
 Relays:
 
