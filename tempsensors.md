@@ -1,6 +1,6 @@
 # Temperature Sensors
 
-We are using DS18B20 digital temperature senors. These are connect to the 1-wire-bus from the RaspberryPI (GPIO 4).
+We are using DS18B20 digital temperature sensors. These are connect to the 1-wire-bus from the RaspberryPI (GPIO 4).
 (HAT fixed Pull-Up 10k, Relayboard Pull-Up potentiometer)
 
 ## Schematic
@@ -25,3 +25,5 @@ An inside temperature sensor (1-4) can be defined to set a specific sensor as a 
 ## Hardware
 
 There is a 10k pullup resistor on the RPI HAT and a 0-10k potentiometer on the relayboard. Normally, with the 10k, four sensors can be read without any problem. In case there are more sensors connected or long wires are in place, change the resistance on the relayboard with the potentiometer. This can help to catch all sensors.
+
+[Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/van-pi-temperatursensor-ds18b20)

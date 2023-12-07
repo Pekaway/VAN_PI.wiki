@@ -1,6 +1,6 @@
-## Water Level Measuring
+# Water Level Measuring
 
-# Hardware
+## Hardware
 
 ADS1115 at adress 0x48 on I2C
 
@@ -15,6 +15,8 @@ remove follwing jumpers:
 - jp3 - adc4 <br>
 - jp4 - adc3 <br>
 
+[Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/votronic-tankelektrode-15-50k-5545)
+
 
 ## Resistance sensors
 
@@ -26,6 +28,14 @@ set follwing jumpers:
 - jp2 - adc1 <br>
 - jp3 - adc4 <br>
 - jp4 - adc3 <br>
+
+[Buy in our Shop](https://pekaway.de/collections/alle-produkte/products/van-pi-tankgeber-treibstoff-wasser-0-190-ohm)
+
+
+## Flow-Sensors
+### In Progress…
+In the meantime, you can read [this tutorial](https://pekaway.de/blogs/tutorials/flowsensoren-in-van-pi-einbinden-filter-durchfluss-messen)
+
  
 # Software
 

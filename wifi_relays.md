@@ -13,10 +13,12 @@ So far we included <a href="https://www.tasmota.info" target="_blank">Tasmota</a
 
 Click on 'Config' from the main menu, then head over to 'Relays' and activate 'Wifi Relays'. On the bottom of the corresponding column you'll find a button 'Set Wrelay Firmware'. Click on it and you'll be prompted to a form in which you can set the desired firmware for all wifi-relays.
 
+[Try here in Demo…](https://demo.pekaway.de/#!/9)
+
 ## Configuration Tasmota
 
 Connect to your Tasmota devices web-interface.
-Set 'RPI-IP:1883' as host in your Tasmota devices MQTT settings. then use the relay you want to use for this device as the topic ('wrelay1' to 'wrelay8', case sensitive!). The full topic needs to be 'pkw/%prefix%/%topic%'
+Set 'RPI-IP:1883' as host in your Tasmota devices MQTT settings. Then use the relay you want to use for this device as the topic ('wrelay1' to 'wrelay8', case sensitive!). The full topic needs to be 'pkw/%prefix%/%topic%'
 
 ## Configuration Shelly
 
@@ -28,9 +30,7 @@ Please be advised, you won't be able to use the Shelly cloud function via the Sh
 
 ## Flashing Tasmota
 
-We prepared a Tasmota image with everything preconfigured, all you need to set is the wifi credentials so that your Tasmota device can connect to the broker.
-
-You can flash it by either directly connecting your device to the Raspberry Pi and go to Config -> System -> Flashtool (see <a href="/mkdocs/config/#flashtool">here</a>), or use our webflasher at <a href="https://flashesp.pekaway.de" target="_blank">flashesp</a>. You can also download the image from <a href="https://downloads.vanpi.de" target="_blank">https://downloads.vanpi.de</a> and flash it in your preferred way.
+You can flash it by either directly connecting your device to the Raspberry Pi and go to Config -> System -> Flashtool, <br>  or use the Tasmota [Webflasher](https://tasmota.github.io/install/).
 
 ## More
 

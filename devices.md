@@ -65,9 +65,11 @@ Known JBD batteries:
 
 ## MaxxFan
 
-#IR
+### IR
+Check [this tutorial](https://pekaway.de/blogs/tutorials/maxxfan-uber-infrarot-steuern?_pos=1&_psq=maxx&_ss=e&_v=1.0) on our Website.
 
-#Wired
+### Wired
+In Progress...
 
 ## GOK Senso4s Gas Gauge (Bluetooth)
 ...
