@@ -132,7 +132,7 @@ Reminder: Only the latest display firmware will work properly with the latest VA
 We modified the Nextion display so that you can not flash our firmware on a normal Nextion display. Please understand that programming a proper user interface for that display comes with a lot of work, which we do not want to be released as open source for now.
 
 ## Nextion HMI basic file
-We are working on an open source-basic display image which you can use with your Nextion Display, planned for October 2022. It will have less features, but it'll be open for you to modify it to your likings.
+You can find a basic HMI file at the end of this site: https://pekaway.de/blogs/tutorials/touchdisplay-programmierung. It has less features, but it's be open for you to modify to your likings.
 
 
 ## 3D Print Data
