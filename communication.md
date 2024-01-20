@@ -66,8 +66,8 @@ Switch all off:
 Set date and time:
 
   * `PUT /attime?date=YY/MM/DD&time=hh:mm:ss&gmt=+04` - this will set the date and time of the server with gmt being 15min steps to Greenwich Mean Time, so range is -48 to +48
-  * (Headers are "Content-Type: text/html; charset=utf-8")
-  * Remember to turn off network time sync (systemd-timesyncd.service), otherwise it'll always overwrite the time.
+    - (Headers are "Content-Type: text/html; charset=utf-8")
+    - Remember to turn off network time sync (systemd-timesyncd.service), otherwise it'll always overwrite the time.
 
 
 
